@@ -8,7 +8,7 @@ export const PING = 'RETURN 1 AS ok';
 export const LABEL_COUNTS = `
   UNWIND ['Supplier','Product','Component','Material'] AS label
   CALL { WITH label
-         MATCH (n) WHERE label(n)[0] = label
+         MATCH (n) WHERE labels(n)[0] = label
          RETURN count(n) AS total }
   RETURN label, total
   ORDER BY total DESC

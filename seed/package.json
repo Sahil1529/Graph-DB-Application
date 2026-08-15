@@ -1,0 +1,10 @@
+{
+  "name": "supply-chain-graph-seed",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "neo4j-driver": "^5.26.0"
+  }
+}
